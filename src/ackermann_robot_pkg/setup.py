@@ -33,7 +33,7 @@ setup(
     maintainer='mw',
     maintainer_email='marc.wester@gmail.com',
     description='Gazebo test for the ackermann robot',
-    license='MIT',
+    license='LicenseRef-MITNC-1.0',
     entry_points={
         'console_scripts': [
             'control_ackermann = ackermann_robot_pkg.control_ackermann:main',

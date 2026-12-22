@@ -5,7 +5,7 @@
   <version>0.0.0</version>
   <description>Package for the ackermann robot</description>
   <maintainer email="marc.wester@gmail.com">mw</maintainer>
-  <license>MIT</license>
+  <license>LicenseRef-MITNC-1.0</license>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
